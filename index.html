@@ -11,6 +11,7 @@
       --ink: #14201b;
       --muted: #4b5d55;
       --coral: #e85d56;
+      --mint: #34d399;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -24,6 +25,18 @@
     .hero { margin-bottom: 24px; }
     .hero h1 { font-size: 2rem; margin-bottom: 6px; }
     .hero p { color: #b7cbc1; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: #1b2d25;
+      color: var(--mint);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid #2d4a3d;
+    }
     .folio {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -73,9 +86,19 @@
       border: 1px solid #263b31;
       border-radius: 12px;
       padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
     }
     .card h3 { font-size: 1.05rem; margin-bottom: 6px; color: #fff; }
     .card p { font-size: 0.9rem; color: #b7cbc1; }
+    .card a {
+      color: var(--mint);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
     footer {
       margin-top: 28px;
       text-align: center;
@@ -89,6 +112,11 @@
     <header class="hero">
       <h1>Niraj Mallik — 2026 Builder Wrapped</h1>
       <p>Problem = Solve = Success • Think = Do • MIT License (© 2026 Nirajmallik@-hub)</p>
+      <div class="hero-links">
+        <a class="btn" href="https://github.com/nirajmallik143-hub" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn" href="https://mallik-group-humanity.vercel.app" target="_blank" rel="noopener">Mallik Group for Humanity</a>
+        <a class="btn" href="https://github.com/Mallikgroup-for-Humanity" target="_blank" rel="noopener">GitHub Org</a>
+      </div>
     </header>
 
     <section class="folio">
@@ -121,28 +149,46 @@
 
     <section class="projects">
       <article class="card">
-        <h3>Sikshya Global AI</h3>
-        <p>Multilingual, multi-curriculum educational PWA and hybrid cloud/local-LLM tutoring platform.</p>
+        <div>
+          <h3>Sikshya Global AI</h3>
+          <p>Multilingual, multi-curriculum educational PWA and hybrid cloud/local-LLM tutoring platform.</p>
+        </div>
+        <a href="https://sikshya-ai-global.netlify.app" target="_blank" rel="noopener">Open Live App →</a>
       </article>
       <article class="card">
-        <h3>Humanity Nepal AI</h3>
-        <p>Open-access intelligence with native-language grounding, Agent Mode, and Canvas workspace.</p>
+        <div>
+          <h3>Humanity Nepal AI</h3>
+          <p>Open-access intelligence with native-language grounding, Agent Mode, and Canvas workspace.</p>
+        </div>
+        <a href="https://humanity-nepal-ai.vercel.app" target="_blank" rel="noopener">Open Live App →</a>
       </article>
       <article class="card">
-        <h3>EcoThread</h3>
-        <p>Carbon-aware Python code analyzer with a Three.js / WebGL AST visualizer and PWA support.</p>
+        <div>
+          <h3>EcoThread</h3>
+          <p>Carbon-aware Python code analyzer with a Three.js / WebGL AST visualizer and PWA support.</p>
+        </div>
+        <a href="https://github.com/Mallikgroup-for-Humanity/EcoThread" target="_blank" rel="noopener">View Repository →</a>
       </article>
       <article class="card">
-        <h3>NepalCode Quantum Hub</h3>
-        <p>Mobile-first quantum circuit simulator, OpenQASM/Qiskit exporter, and Screen AI studio.</p>
+        <div>
+          <h3>NepalCode Quantum Hub</h3>
+          <p>Mobile-first quantum circuit simulator, OpenQASM/Qiskit exporter, and Screen AI studio.</p>
+        </div>
+        <a href="https://github.com/nirajmallik143-hub" target="_blank" rel="noopener">Quantum Engine v7.6 →</a>
       </article>
       <article class="card">
-        <h3>MARINESAT ORBIT</h3>
-        <p>Marine and fleet operations prototype evolved from satellite and berth telemetry dashboards.</p>
+        <div>
+          <h3>MARINESAT ORBIT</h3>
+          <p>Marine and fleet operations prototype evolved from satellite and berth telemetry dashboards.</p>
+        </div>
+        <a href="https://github.com/nirajmallik143-hub" target="_blank" rel="noopener">Explore Builds →</a>
       </article>
       <article class="card">
-        <h3>AgriMind AI &amp; Everest Origin</h3>
-        <p>Autonomous crop &amp; market intelligence PWA alongside the Solukhumbu-to-Jhapa glacial water concept.</p>
+        <div>
+          <h3>AgriMind AI &amp; Everest Origin</h3>
+          <p>Autonomous crop &amp; market intelligence PWA alongside the Solukhumbu-to-Jhapa glacial water concept.</p>
+        </div>
+        <a href="https://mallik-group-humanity.vercel.app" target="_blank" rel="noopener">Mallik Group Hub →</a>
       </article>
     </section>
 
