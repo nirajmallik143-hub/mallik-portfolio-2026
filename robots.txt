@@ -10,4 +10,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://nirajmallik.is-a.dev/mallik-portfolio-2026/sitemap.xml
+Sitemap: https://nirajmallik143-hub.github.io/mallik-portfolio-2026/sitemap.xml
